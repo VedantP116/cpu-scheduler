@@ -1,6 +1,6 @@
 # CPU Scheduler in C
 
-I implemented three CPU scheduling algorithms for my Operating Systems coursework at Royal Holloway. The simulator runs the same workload under different scheduling policies so their effect on waiting time and turnaround time can be compared.
+I implemented three CPU scheduling algorithms. The simulator runs the same workload under different scheduling policies so their effect on waiting time and turnaround time can be compared.
 
 ## My contribution
 
